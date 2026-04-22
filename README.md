@@ -2,7 +2,7 @@
 
 > A pixel-precise, fully responsive clone of the Accredian Enterprise website built with **Next.js 14 App Router**, **Tailwind CSS**, and animated blob backgrounds. Features dark/light mode, a lead capture form with API route, and smooth scroll interactions.
 
-🔗 **Live Demo:** [your-vercel-url.vercel.app](https://accredian-enterprise-clone-eight.vercel.app/)  
+🔗 **Live Demo:** [your-vercel-url.vercel.app](https://accredian-enterprise-clone-zeta.vercel.app/)  
 📦 **GitHub:** [github.com/your-username/accredian-enterprise](https://github.com/IshuNishu/accredian-enterprise-clone)
 
 ---
